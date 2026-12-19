@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Toko UMKM Nusantara - Wadah produk lokal berkualitas karya pengrajin dan pelaku UMKM Indonesia." />
+  <title>Toko UMKM Nusantara — Produk Lokal Indonesia</title>
+
+  <!-- Google Fonts: Playfair Display (elegan) & Plus Jakarta Sans (modern & mudah dibaca) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Hubungkan file CSS terpisah -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= HEADER & NAVIGASI ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Logo & Nama UMKM -->
+      <a href="#beranda" class="brand" aria-label="Beranda Toko UMKM Nusantara">
+        <span class="brand-logo" aria-hidden="true">
+          <!-- Ikon daun & anyaman Nusantara sederhana -->
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="#1F5132" />
+            <path d="M20 9C13.5 12 11 19 13 26C16.5 26 23 23.5 27 17C28.5 14.5 28 11 20 9Z" fill="#FAF7F0" />
+            <path d="M13 26C15.5 22 19 18 24 14" stroke="#1F5132" stroke-width="2" stroke-linecap="round" />
+            <circle cx="26.5" cy="26.5" r="4.5" fill="#D4A359" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Toko UMKM Nusantara</strong>
+          <small>Produk Lokal Indonesia</small>
+        </span>
+      </a>
+
+      <!-- Menu Navigasi Desktop & Mobile -->
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang Kami</a>
+        <a href="#produk" class="nav-link">Produk</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <!-- Tombol Keranjang & Tombol Menu Mobile -->
+      <div class="nav-actions">
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Buka keranjang belanja">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-btn-label">Keranjang</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HALAMAN BERANDA ================= -->
+    <section id="beranda" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">100% Karya Asli Pengrajin Indonesia</span>
+          <h1>Kelezatan &amp; Kerajinan Asli Nusantara untuk Anda</h1>
+          <p class="hero-subtitle">
+            Selamat datang di <strong>Toko UMKM Nusantara</strong>. Kami menghadirkan produk lokal pilihan mulai dari kopi pegunungan, batik tulis, anyaman rotan, hingga kuliner khas daerah dengan kualitas terbaik dan pemesanan mudah.
+          </p>
+          <div class="hero-buttons">
+            <a href="#produk" class="btn btn-primary">Lihat Produk</a>
+            <a href="#tentang" class="btn btn-outline">Tentang Kami</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>50+</strong>
+              <span>Mitra UMKM Lokal</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Produk Asli Indonesia</span>
+            </div>
+            <div class="stat-item">
+              <strong>Cepat</strong>
+              <span>Pesan via WhatsApp</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-card">
+            <img src="images/hero-nusantara.jpg" alt="Aneka produk lokal UMKM Nusantara seperti batik, kopi, madu hutan, dan anyaman rotan" />
+            <div class="hero-floating-tag">
+              <span class="dot"></span>
+              <div>
+                <strong>Dukung Produk Lokal</strong>
+                <small>Langsung dari pengrajin daerah</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. HALAMAN TENTANG KAMI ================= -->
+    <section id="tentang" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Profil Usaha</span>
+          <h2>Tentang Toko UMKM Nusantara</h2>
+          <p>Menjembatani karya terbaik pelaku usaha kecil menengah Indonesia agar lebih mudah dikenal dan dijangkau masyarakat luas.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card about-history">
+            <h3>Sejarah Singkat Usaha</h3>
+            <p>
+              <strong>Toko UMKM Nusantara</strong> berdiri pada tahun 2021 berawal dari sebuah komunitas kecil yang ingin membantu para pengrajin dan produsen makanan rumahan di daerah agar produknya bisa dipasarkan secara digital.
+            </p>
+            <p>
+              Berawal dari 5 mitra usaha di Yogyakarta dan Jawa Tengah, kini kami bekerja sama dengan puluhan pelaku UMKM dari Aceh hingga Sulawesi untuk menghadirkan produk lokal yang autentik, higienis, dan bernilai seni tinggi.
+            </p>
+          </div>
+
+          <div class="about-cards-stack">
+            <div class="about-card vision-card">
+              <div class="card-icon" aria-hidden="true">🌿</div>
+              <div>
+                <h3>Visi Usaha</h3>
+                <p>Menjadi etalase digital terpercaya bagi produk lokal Indonesia serta mendorong kemandirian ekonomi pelaku UMKM Nusantara.</p>
+              </div>
+            </div>
+
+            <div class="about-card mission-card">
+              <div class="card-icon" aria-hidden="true">🤝</div>
+              <div>
+                <h3>Misi Usaha</h3>
+                <ul>
+                  <li>Mengkurasi produk UMKM lokal berkualitas tinggi dan ramah lingkungan.</li>
+                  <li>Memberikan kemudahan belanja online yang transparan dan responsif.</li>
+                  <li>Mendampingi mitra UMKM dalam kemasan dan pemasaran digital.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. HALAMAN PRODUK ================= -->
+    <section id="produk" class="products-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Katalog Pilihan</span>
+          <h2>Produk Unggulan Nusantara</h2>
+          <p>Pilih produk favorit Anda, lalu masukkan ke keranjang untuk memesan langsung melalui WhatsApp.</p>
+        </div>
+
+        <!-- Filter Kategori -->
+        <div class="category-filters" role="tablist" aria-label="Filter kategori produk">
+          <button type="button" class="filter-btn active" data-category="Semua">Semua</button>
+          <button type="button" class="filter-btn" data-category="Kuliner">Kuliner</button>
+          <button type="button" class="filter-btn" data-category="Kerajinan">Kerajinan</button>
+          <button type="button" class="filter-btn" data-category="Fashion">Fashion &amp; Batik</button>
+        </div>
+
+        <!-- Daftar Kartu Produk (diisi otomatis oleh script.js) -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= 4. HALAMAN KONTAK ================= -->
+    <section id="kontak" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Hubungi Kami</span>
+          <h2>Kontak &amp; Lokasi Usaha</h2>
+          <p>Punya pertanyaan mengenai stok, pemesanan grosir, atau kemitraan UMKM? Jangan ragu menghubungi kami.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Informasi Kontak -->
+          <div class="contact-info-card">
+            <h3>Informasi Toko</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Alamat Usaha</strong>
+                  <p>Jl. Malioboro Selatan No. 88, Kec. Gondomanan, Kota Yogyakarta, DI Yogyakarta 55122</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">💬</span>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <p><a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">+62 812-3456-7890</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:halo@umkmnusantara.id">halo@umkmnusantara.id</a></p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="social-box">
+              <strong>Media Sosial Kami</strong>
+              <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-pill">Facebook</a>
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-pill">TikTok</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Pesan Cepat ke WhatsApp -->
+          <form class="contact-form-card" id="contactForm">
+            <h3>Kirim Pesan Cepat</h3>
+            <p class="form-note">Pesan Anda akan langsung diteruskan ke WhatsApp admin Toko UMKM Nusantara.</p>
+
+            <div class="form-group">
+              <label for="contactName">Nama Lengkap</label>
+              <input type="text" id="contactName" placeholder="Contoh: Budi Santoso" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Pesan / Pertanyaan</label>
+              <textarea id="contactMessage" rows="4" placeholder="Tulis pertanyaan tentang produk atau pesanan Anda..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Kirim via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>Toko UMKM Nusantara</strong>
+        <p>Bangga memakai dan mengonsumsi produk lokal buatan anak bangsa.</p>
+      </div>
+      <p class="copyright">&copy; 2026 Toko UMKM Nusantara. Hak Cipta Dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- ================= 5. KERANJANG BELANJA (SLIDE-OVER DRAWER) ================= -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang Belanja" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Keranjang Belanja</h3>
+      <button type="button" class="close-cart-btn" id="closeCartBtn" aria-label="Tutup keranjang">&times;</button>
+    </div>
+
+    <!-- Daftar item yang dipilih -->
+    <div class="cart-items" id="cartItems">
+      <!-- Diisi otomatis oleh script.js -->
+    </div>
+
+    <!-- Ringkasan & Checkout WhatsApp -->
+    <div class="cart-footer" id="cartFooter">
+      <div class="checkout-fields">
+        <label for="customerName">Nama Pemesan (opsional)</label>
+        <input type="text" id="customerName" placeholder="Nama Anda" />
+
+        <label for="customerAddress">Alamat / Catatan Pengiriman (opsional)</label>
+        <input type="text" id="customerAddress" placeholder="Contoh: Jl. Merdeka No. 10, Bandung" />
+      </div>
+
+      <div class="cart-total-row">
+        <span>Total Harga</span>
+        <strong id="cartTotal">Rp 0</strong>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">
+        Checkout via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Notifikasi Toast saat tambah produk -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Hubungkan file JavaScript terpisah -->
+  <script src="script.js"></script>
+</body>
+</html>
+
